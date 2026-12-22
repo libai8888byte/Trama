@@ -1,0 +1,4 @@
+name: Trama Android APK
+on: workflow_dispatch
+permissions: {contents: read}
+jobs: {build: {runs-on: ubuntu-24.04, steps: [{uses: actions/checkout@v4}, {run: 'git clone --depth 1 --branch stable https://github.com/flutter/flutter.git "$HOME/flutter" && echo "$HOME/flutter/bin" >> "$GITHUB_PATH"'}, {run: 'flutter pub get'}, {run: 'export JAVA_HOME="$JAVA_HOME_17_X64"; flutter build apk --release'}, {uses: actions/upload-artifact@v4, with: {name: Trama-Android, path: build/app/outputs/flutter-apk/app-release.apk, if-no-files-found: error}}]}}
