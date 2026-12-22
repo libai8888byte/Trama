@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trama · Mac</title><link rel="stylesheet" href="/ui.css"><script src="/ui.js" defer></script>
+</head><body>
+<header><strong><b>∞</b> Trama</strong><span class="local" id="local"></span><button id="lang">EN</button><button id="quit"></button></header>
+<main><aside>
+<h2 id="devices"></h2>
+<button id="name"></button><p id="ips"></p>
+<div id="peers"></div>
+<hr>
+<label><input type="checkbox" id="visible"><span id="discover"></span></label>
+<p id="guide"></p><div id="nearby"></div>
+<form id="probe"><input id="ip" placeholder="192.168.1.24" required><button id="connect">+</button></form>
+<p id="help"></p>
+<button id="clear"></button>
+</aside>
+<section><div class="top"><h2 id="title"></h2><input type="search" id="search"></div>
+<div id="history"></div>
+<footer>
+<div class="row"><small id="to"></small><div id="targets"></div></div>
+<div id="files"></div>
+<form id="send"><button type="button" id="select"></button><textarea rows="1" id="text" maxlength="4000"></textarea><button id="submit" class="primary"></button></form>
+<div class="row"><label><input type="checkbox" id="shared"><span id="public"></span></label><label><input type="checkbox" id="dates"><span id="modified"></span></label></div>
+<small id="privacy"></small>
+</footer></section>
+</main><div hidden id="toast" role="status"></div>
+</body></html>

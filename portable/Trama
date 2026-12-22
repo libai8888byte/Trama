@@ -1,0 +1,15 @@
+#!/bin/sh
+# Invoked by Finder from the app bundle.
+set -u
+umask 077
+here=$(cd -P "$(dirname "$0")" && pwd) || exit 1
+cd "$here/../Resources" || exit 1
+case "$(/usr/bin/uname -m)" in
+  arm64) runtime=dartvm-arm64 ;;
+  x86_64) runtime=dartvm-x64 ;;
+  *) exit 1 ;;
+esac
+if ! "$here/$runtime" trama.dill; then
+  /usr/bin/osascript -e 'display alert "Trama" message "No se pudo abrir. Comprueba que no haya otra instancia y que el puerto 46281 esté libre. / Could not start. Check for another instance and port 46281."'
+  exit 1
+fi
