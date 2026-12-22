@@ -1,0 +1,19 @@
+00:00 +0: loading test/ui_test.dart
+00:00 +0: test/ui_test.dart: (setUpAll)
+00:00 +0: test/ui_test.dart: Conversation, language and two recipients at 360
+00:03 +1: test/ui_test.dart: Conversation, language and two recipients at 1180
+00:04 +2: test/ui_test.dart: (tearDownAll)
+00:04 +2: loading test/portable_test.dart
+00:05 +2: test/portable_test.dart: Browser control requires local origin and token, round trips a photo through the shared node
+00:07 +3: loading test/lan_test.dart
+00:07 +3: test/lan_test.dart: (setUpAll)
+00:09 +3: test/lan_test.dart: Local address filter and export names
+00:09 +4: test/lan_test.dart: PKCS12 key can be imported by the Linux runtime
+00:10 +5: test/lan_test.dart: Identity survives reload
+00:10 +6: test/lan_test.dart: Unpaired reader is refused and a changed TLS endpoint is rejected
+00:10 +7: test/lan_test.dart: Four peers, two recipients, explicit accept, independent receipt and history
+00:10 +8: test/lan_test.dart: Offline catch-up over 30 notes, reverse direction and no repeats
+00:11 +9: test/lan_test.dart: Decline, sender withdrawal and resume retry on corrupt partial
+00:12 +10: test/lan_test.dart: Resume from disk, deduplicate and revoke access
+00:16 +11: test/lan_test.dart: (tearDownAll)
+00:16 +11: All tests passed!
